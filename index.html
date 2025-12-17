@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 22</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 22: Troca de Presentes e Favores 🇮🇹<br>(Scambio di Regali e Favori)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao e bentornato/a!</em> A vida social é feita de interações, e saber como oferecer, pedir e agradecer é fundamental. Na aula de hoje, vamos aprender a falar sobre a <strong>troca de presentes e favores</strong>. Para tornar nossa comunicação mais eficiente e natural, vamos dominar uma das estruturas mais elegantes do italiano: os <strong>pronomes combinados</strong> (<em>me lo, te la, glielo...</em>). Eles são a fusão dos pronomes indiretos (a quem?) e diretos (o quê?), permitindo-nos dizer "eu dou isso a você" em uma única, fluida expressão. Esta é uma habilidade chave do nível B1 que fará seu italiano soar muito mais autêntico. <em>Sei pronto/a a scambiare qualche favore?</em> (Você está pronto/a para trocar alguns favores?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Presentes e Favores</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Il regalo</strong> <button class="audio-link" onclick="playAudio('Il regalo')">🔊</button></td>
+    <td>O presente<br><span class="ipa">/il reˈɡa.lo/</span><br><span class="pronuncia-guia">(Il re-GÁ-lo)</span></td>
+    <td><strong>Ringraziare</strong> <button class="audio-link" onclick="playAudio('Ringraziare')">🔊</button></td>
+    <td>Agradecer<br><span class="ipa">/rin.ɡratˈtsja.re/</span><br><span class="pronuncia-guia">(Rin-gra-TSIÁ-re)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il favore / Il piacere</strong> <button class="audio-link" onclick="playAudio('Il favore. Il piacere')">🔊</button></td>
+    <td>O favor<br><span class="ipa">/il faˈvo.re/</span><br><span class="pronuncia-guia">(Il fa-VÔ-re)</span></td>
+    <td><strong>Il biglietto (d'auguri)</strong> <button class="audio-link" onclick="playAudio('Il biglietto')">🔊</button></td>
+    <td>O cartão (de felicitações)<br><span class="ipa">/il biʎˈʎet.to/</span><br><span class="pronuncia-guia">(Il bi-LHÉT-to)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La sorpresa</strong> <button class="audio-link" onclick="playAudio('La sorpresa')">🔊</button></td>
+    <td>A surpresa<br><span class="ipa">/la sorˈpre.za/</span><br><span class="pronuncia-guia">(La sor-PRÊ-za)</span></td>
+    <td><strong>Il pacchetto</strong> <button class="audio-link" onclick="playAudio('Il pacchetto')">🔊</button></td>
+    <td>O pacote (pequeno)<br><span class="ipa">/il pakˈket.to/</span><br><span class="pronuncia-guia">(Il pak-KÉT-to)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Prestare</strong> <button class="audio-link" onclick="playAudio('Prestare')">🔊</button></td>
+    <td>Emprestar<br><span class="ipa">/preˈsta.re/</span><br><span class="pronuncia-guia">(Pres-TÁ-re)</span></td>
+    <td><strong>La carta da regalo</strong> <button class="audio-link" onclick="playAudio('La carta da regalo')">🔊</button></td>
+    <td>O papel de presente<br><span class="ipa">/la ˈkar.ta da reˈɡa.lo/</span><br><span class="pronuncia-guia">(La CÁR-ta da re-GÁ-lo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Restituire</strong> <button class="audio-link" onclick="playAudio('Restituire')">🔊</button></td>
+    <td>Devolver<br><span class="ipa">/re.stiˈtwi.re/</span><br><span class="pronuncia-guia">(Res-ti-TUÍ-re)</span></td>
+    <td><strong>Il fiocco</strong> <button class="audio-link" onclick="playAudio('Il fiocco')">🔊</button></td>
+    <td>O laço<br><span class="ipa">/il ˈfjɔk.ko/</span><br><span class="pronuncia-guia">(Il FIÓK-ko)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Regalare</strong> <button class="audio-link" onclick="playAudio('Regalare')">🔊</button></td>
+    <td>Presentear<br><span class="ipa">/re.ɡaˈla.re/</span><br><span class="pronuncia-guia">(Re-ga-LÁ-re)</span></td>
+    <td><strong>Scartare</strong> <button class="audio-link" onclick="playAudio('Scartare')">🔊</button></td>
+    <td>Desembrulhar<br><span class="ipa">/skarˈta.re/</span><br><span class="pronuncia-guia">(Scar-TÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Chiedere</strong> <button class="audio-link" onclick="playAudio('Chiedere')">🔊</button></td>
+    <td>Pedir<br><span class="ipa">/ˈkjɛ.de.re/</span><br><span class="pronuncia-guia">(QUIÉ-de-re)</span></td>
+    <td><strong>Il pensiero</strong> <button class="audio-link" onclick="playAudio('Il pensiero')">🔊</button></td>
+    <td>A lembrancinha ("o pensamento")<br><span class="ipa">/il penˈsjɛ.ro/</span><br><span class="pronuncia-guia">(Il pen-SIÉ-ro)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Dare una mano</strong> <button class="audio-link" onclick="playAudio('Dare una mano')">🔊</button></td>
+    <td>Dar uma mão, Ajudar<br><span class="ipa">/ˈda.re ˈu.na ˈma.no/</span><br><span class="pronuncia-guia">(DÁ-re Ú-na MÁ-no)</span></td>
+    <td><strong>Gentile</strong> <button class="audio-link" onclick="playAudio('Gentile')">🔊</button></td>
+    <td>Gentil<br><span class="ipa">/dʒenˈti.le/</span><br><span class="pronuncia-guia">(Djen-TÍ-le)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Mandare</strong> <button class="audio-link" onclick="playAudio('Mandare')">🔊</button></td>
+    <td>Mandar, Enviar<br><span class="ipa">/manˈda.re/</span><br><span class="pronuncia-guia">(Man-DÁ-re)</span></td>
+    <td><strong>Volentieri</strong> <button class="audio-link" onclick="playAudio('Volentieri')">🔊</button></td>
+    <td>Com prazer<br><span class="ipa">/vo.lenˈtjɛ.ri/</span><br><span class="pronuncia-guia">(Vo-len-TIÉ-ri)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Spiegare</strong> <button class="audio-link" onclick="playAudio('Spiegare')">🔊</button></td>
+    <td>Explicar<br><span class="ipa">/spjeˈɡa.re/</span><br><span class="pronuncia-guia">(Spie-GÁ-re)</span></td>
+    <td><strong>Il mazzo di fiori</strong> <button class="audio-link" onclick="playAudio('Il mazzo di fiori')">🔊</button></td>
+    <td>O buquê de flores<br><span class="ipa">/il ˈmat.tso di ˈfjo.ri/</span><br><span class="pronuncia-guia">(Il MÁT-tso di FIÔ-ri)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 I Pronomi Combinati (Os Pronomes Combinados)</h4>
+  <p>Os pronomes combinados são a fusão de um <strong>pronome indireto</strong> (a quem?) com um <strong>pronome direto</strong> (o quê?). Eles nos permitem dizer "eu dou isso a você" de forma muito mais concisa. A ordem é sempre: <strong>INDIRETO + DIRETO</strong>.</p>
+  
+  <h4>Regras de Formação</h4>
+  <p>1. Os pronomes indiretos <strong>mi, ti, ci, vi</strong> mudam a vogal para <strong>'e'</strong> quando combinados.</p>
+  <p>2. Os pronomes indiretos <strong>gli</strong> (a ele), <strong>le</strong> (a ela) e <strong>Le</strong> (formal) se fundem com o pronome direto, formando uma única palavra com <strong>glie-</strong>.</p>
+   <table>
+    <tr><th>Indireto + Direto</th><th>lo</th><th>la</th><th>li</th><th>le</th></tr>
+    <tr><td><strong>mi</strong> (a mim)</td><td><strong>me lo</strong></td><td><strong>me la</strong></td><td><strong>me li</strong></td><td><strong>me le</strong></td></tr>
+    <tr><td><strong>ti</strong> (a ti)</td><td><strong>te lo</strong></td><td><strong>te la</strong></td><td><strong>te li</strong></td><td><strong>te le</strong></td></tr>
+    <tr><td><strong>gli</strong> (a ele)</td><td><strong>glielo</strong></td><td><strong>gliela</strong></td><td><strong>glieli</strong></td><td><strong>gliele</strong></td></tr>
+    <tr><td><strong>le</strong> (a ela)</td><td><strong>glielo</strong></td><td><strong>gliela</strong></td><td><strong>glieli</strong></td><td><strong>gliele</strong></td></tr>
+    <tr><td><strong>ci</strong> (a nós)</td><td><strong>ce lo</strong></td><td><strong>ce la</strong></td><td><strong>ce li</strong></td><td><strong>ce le</strong></td></tr>
+    <tr><td><strong>vi</strong> (a vós)</td><td><strong>ve lo</strong></td><td><strong>ve la</strong></td><td><strong>ve li</strong></td><td><strong>ve le</strong></td></tr>
+  </table>
+    <p>Exemplo: Mi presti la penna? (Você me empresta a caneta?) -> Sì, <strong>te la</strong> presto. (Sim, eu a empresto a você.)</p>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 Pronomes Combinados com o Passato Prossimo</h4>
+    <p>A regra de concordância que aprendemos com os pronomes diretos continua valendo aqui: o <strong>particípio passado concorda com o pronome DIRETO</strong> (lo, la, li, le).</p>
+    <table>
+        <tr><th>Exemplo</th><th>Análise + Áudio</th></tr>
+        <tr><td>- Mi hai comprato il libro?</td><td>- Sì, <strong>te l'ho</strong> comprat<strong>o</strong>. <button class="audio-link" onclick="playAudio('Sì, te l\'ho comprato.')">🔊</button> <br>(Concorda com `lo` -> `il libro`)</td></tr>
+        <tr><td>- Ci hai portato la torta?</td><td>- Sì, <strong>ve l'ho</strong> portat<strong>a</strong>. <button class="audio-link" onclick="playAudio('Sì, ve l\'ho portata.')">🔊</button> <br>(Concorda com `la` -> `la torta`)</td></tr>
+        <tr><td>- Hai dato i biglietti a Marco?</td><td>- Sì, <strong>glieli</strong> ho dat<strong>i</strong>. <button class="audio-link" onclick="playAudio('Sì, glieli ho dati.')">🔊</button> <br>(Concorda com `li` -> `i biglietti`)</td></tr>
+        <tr><td>- Hai restituito le chiavi a Maria?</td><td>- Sì, <strong>gliele</strong> ho restituit<strong>e</strong>. <button class="audio-link" onclick="playAudio('Sì, gliele ho restituite.')">🔊</button> <br>(Concorda com `le` -> `le chiavi`)</td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Mi presti la tua penna? <button class="audio-link" onclick="playAudio('Mi presti la tua penna?')">🔊</button></td><td><span class="ipa">/mi ˈprɛ.sti la ˈtu.a ˈpen.na/</span><br><span class="pronuncia-guia">(Mi PRÉS-ti la TÚ-a PÉN-na?)</span></td><td>Você me empresta sua caneta?</td></tr>
+    <tr><td>2. Certo, te la presto volentieri. <button class="audio-link" onclick="playAudio('Certo, te la presto volentieri.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to te la ˈprɛ.sto vo.lenˈtjɛ.ri/</span><br><span class="pronuncia-guia">(TCHÉR-to, te la PRÉS-to vo-len-TIÉ-ri)</span></td><td>Claro, a empresto a você com prazer.</td></tr>
+    <tr><td>3. Hai comprato il regalo per Marco? <button class="audio-link" onclick="playAudio('Hai comprato il regalo per Marco?')">🔊</button></td><td><span class="ipa">/ˈai komˈpra.to il reˈɡa.lo per ˈmar.ko/</span><br><span class="pronuncia-guia">(Ái com-PRÁ-to il re-GÁ-lo per MÁR-co?)</span></td><td>Você comprou o presente para o Marco?</td></tr>
+    <tr><td>4. Sì, gliel'ho comprato stamattina. <button class="audio-link" onclick="playAudio('Sì, gliel\'ho comprato stamattina.')">🔊</button></td><td><span class="ipa">/ˈsi ʎɛˈlɔ komˈpra.to sta.matˈti.na/</span><br><span class="pronuncia-guia">(Sì, lhe-LÓ com-PRÁ-to sta-mat-TÍ-na)</span></td><td>Sim, o comprei para ele esta manhã.</td></tr>
+    <tr><td>5. Ci porti i caffè? <button class="audio-link" onclick="playAudio('Ci porti i caffè?')">🔊</button></td><td><span class="ipa">/tʃi ˈpɔr.ti i kafˈfɛ/</span><br><span class="pronuncia-guia">(Tchi PÓR-ti i caf-FÉ?)</span></td><td>Você nos traz os cafés?</td></tr>
+    <tr><td>6. Certo, ve li porto subito. <button class="audio-link" onclick="playAudio('Certo, ve li porto subito.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to ve li ˈpɔr.to ˈsu.bi.to/</span><br><span class="pronuncia-guia">(TCHÉR-to, ve li PÓR-to SÚ-bi-to)</span></td><td>Claro, os trago para vocês imediatamente.</td></tr>
+    <tr><td>7. Hai restituito le chiavi a Maria? <button class="audio-link" onclick="playAudio('Hai restituito le chiavi a Maria?')">🔊</button></td><td><span class="ipa">/ˈai re.stiˈtwi.to le ˈkja.vi a maˈri.a/</span><br><span class="pronuncia-guia">(Ái res-ti-TUÍ-to le QUIÁ-vi a Ma-RÍ-a?)</span></td><td>Você devolveu as chaves para a Maria?</td></tr>
+    <tr><td>8. Sì, gliele ho restituite ieri. <button class="audio-link" onclick="playAudio('Sì, gliele ho restituite ieri.')">🔊</button></td><td><span class="ipa">/ˈsi ˈʎɛ.le ɔ re.stiˈtwi.te ˈjɛ.ri/</span><br><span class="pronuncia-guia">(Sì, LHÉ-le ó res-ti-TUÍ-te IÉ-ri)</span></td><td>Sim, as devolvi a ela ontem.</td></tr>
+    <tr><td>9. Mi puoi fare un favore? <button class="audio-link" onclick="playAudio('Mi puoi fare un favore?')">🔊</button></td><td><span class="ipa">/mi ˈpwɔi ˈfa.re un faˈvo.re/</span><br><span class="pronuncia-guia">(Mi puói FÁ-re un fa-VÔ-re?)</span></td><td>Pode me fazer um favor?</td></tr>
+    <tr><td>10. Certo, dimmi tutto. Te lo faccio volentieri. <button class="audio-link" onclick="playAudio('Certo, dimmi tutto. Te lo faccio volentieri.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to ˈdim.mi ˈtut.to te lo ˈfat.tʃo vo.lenˈtjɛ.ri/</span><br><span class="pronuncia-guia">(TCHÉR-to, DÍM-mi TÚT-to. Te lo FÁ-tcho vo-len-TIÉ-ri)</span></td><td>Claro, diga-me tudo. O faço para você com prazer.</td></tr>
+    <tr><td>11. Se vedo i tuoi genitori, glielo dico io. <button class="audio-link" onclick="playAudio('Se vedo i tuoi genitori, glielo dico io.')">🔊</button></td><td><span class="ipa">/se ˈve.do i ˈtwɔ.i dʒe.niˈto.ri ˈʎɛ.lo ˈdi.ko ˈi.o/</span><br><span class="pronuncia-guia">(Se VÊ-do i tuói dje-ni-TÔ-ri, LHÉ-lo DÍ-co Í-o)</span></td><td>Se eu vir seus pais, eu digo a eles.</td></tr>
+    <tr><td>12. Mi hai mandato l'e-mail? <button class="audio-link" onclick="playAudio('Mi hai mandato l\'e-mail?')">🔊</button></td><td><span class="ipa">/mi ˈai manˈda.to leˈmɛil/</span><br><span class="pronuncia-guia">(Mi ái man-DÁ-to le-mêil?)</span></td><td>Você me mandou o e-mail?</td></tr>
+    <tr><td>13. Sì, te l'ho mandata un'ora fa. <button class="audio-link" onclick="playAudio('Sì, te l\'ho mandata un\'ora fa.')">🔊</button></td><td><span class="ipa">/ˈsi te lɔ manˈda.ta uˈno.ra fa/</span><br><span class="pronuncia-guia">(Sì, te ló man-DÁ-ta u-NÔ-ra fá)</span></td><td>Sim, o mandei para você há uma hora.</td></tr>
+    <tr><td>14. Chi vi ha dato questa informazione? <button class="audio-link" onclick="playAudio('Chi vi ha dato questa informazione?')">🔊</button></td><td><span class="ipa">/ˈki vi a ˈda.to ˈkwe.sta in.for.matˈtsjo.ne/</span><br><span class="pronuncia-guia">(Qui vi á DÁ-to QUÊS-ta in-for-ma-TSIÔ-ne?)</span></td><td>Quem deu a vocês esta informação?</td></tr>
+    <tr><td>15. Ce l'ha data il direttore. <button class="audio-link" onclick="playAudio('Ce l\'ha data il direttore.')">🔊</button></td><td><span class="ipa">/tʃe la ˈda.ta il di.retˈto.re/</span><br><span class="pronuncia-guia">(Tche la DÁ-ta il di-ret-TÔ-re)</span></td><td>O diretor a deu para nós.</td></tr>
+    <tr><td>16. Ti piacciono questi fiori? Te li ho comprati. <button class="audio-link" onclick="playAudio('Ti piacciono questi fiori? Te li ho comprati.')">🔊</button></td><td><span class="ipa">/ti ˈpjat.tʃo.no ˈkwe.sti ˈfjo.ri te li ɔ komˈpra.ti/</span><br><span class="pronuncia-guia">(Ti PIÁ-tcho-no QUÊS-ti FIÔ-ri? Te li ó com-PRÁ-ti)</span></td><td>Você gosta destas flores? Eu as comprei para você.</td></tr>
+    <tr><td>17. Grazie, sono bellissimi! Non dovevi. <button class="audio-link" onclick="playAudio('Grazie, sono bellissimi! Non dovevi.')">🔊</button></td><td><span class="ipa">/ˈɡrat.tsje ˈso.no belˈlis.si.mi non doˈve.vi/</span><br><span class="pronuncia-guia">(GRÁ-tsie, SÔ-no bel-LÍS-si-mi! Non do-VÊ-vi)</span></td><td>Obrigado, são belíssimos! Não precisava.</td></tr>
+    <tr><td>18. Hai spiegato le regole ai nuovi giocatori? <button class="audio-link" onclick="playAudio('Hai spiegato le regole ai nuovi giocatori?')">🔊</button></td><td><span class="ipa">/ˈai spjeˈɡa.to le ˈrɛ.ɡo.le ai ˈnwɔ.vi dʒo.kaˈto.ri/</span><br><span class="pronuncia-guia">(Ái spie-GÁ-to le RÉ-go-le ái NUÔ-vi djo-ca-TÔ-ri?)</span></td><td>Você explicou as regras aos novos jogadores?</td></tr>
+    <tr><td>19. Sì, gliele ho spiegate prima della partita. <button class="audio-link" onclick="playAudio('Sì, gliele ho spiegate prima della partita.')">🔊</button></td><td><span class="ipa">/ˈsi ˈʎɛ.le ɔ spjeˈɡa.te ˈpri.ma ˈdel.la parˈti.ta/</span><br><span class="pronuncia-guia">(Sì, LHÉ-le ó spie-GÁ-te PRÍ-ma DÉL-la par-TÍ-ta)</span></td><td>Sim, as expliquei a eles antes da partida.</td></tr>
+    <tr><td>20. Se vuoi il mio consiglio, te lo do volentieri. <button class="audio-link" onclick="playAudio('Se vuoi il mio consiglio, te lo do volentieri.')">🔊</button></td><td><span class="ipa">/se ˈvwɔi il ˈmi.o konˈsiʎ.ʎo te lo dɔ vo.lenˈtjɛ.ri/</span><br><span class="pronuncia-guia">(Se vuói il MÍ-o con-SÍ-lho, te lo dó vo-len-TIÉ-ri)</span></td><td>Se você quer meu conselho, eu o dou a você com prazer.</td></tr>
+    <tr><td>21. Me lo dici qual è il problema? <button class="audio-link" onclick="playAudio('Me lo dici qual è il problema?')">🔊</button></td><td><span class="ipa">/me lo ˈdi.tʃi ˈkwal ɛ il proˈblɛ.ma/</span><br><span class="pronuncia-guia">(Me lo DÍ-tchi quál é il pro-BLÉ-ma?)</span></td><td>Você me diz qual é o problema?</td></tr>
+    <tr><td>22. Non te lo posso dire adesso. <button class="audio-link" onclick="playAudio('Non te lo posso dire adesso.')">🔊</button></td><td><span class="ipa">/non te lo ˈpɔs.so ˈdi.re aˈdɛs.so/</span><br><span class="pronuncia-guia">(Non te lo PÓS-so DÍ-re a-DÉS-so)</span></td><td>Não posso dizê-lo a você agora.</td></tr>
+    <tr><td>23. Chi mi porta un bicchiere d'acqua? <button class="audio-link" onclick="playAudio('Chi mi porta un bicchiere d\'acqua?')">🔊</button></td><td><span class="ipa">/ˈki mi ˈpɔr.ta um bikˈkjɛ.re ˈdak.kwa/</span><br><span class="pronuncia-guia">(Qui mi PÓR-ta um bi-QUIÉ-re DÁK-qua?)</span></td><td>Quem me traz um copo de água?</td></tr>
+    <tr><td>24. Te lo porto io! <button class="audio-link" onclick="playAudio('Te lo porto io!')">🔊</button></td><td><span class="ipa">/te lo ˈpɔr.to ˈi.o/</span><br><span class="pronuncia-guia">(Te lo PÓR-to Í-o!)</span></td><td>Eu o trago para você!</td></tr>
+    <tr><td>25. La mamma ci ha preparato la cena. Ce l'ha già portata. <button class="audio-link" onclick="playAudio('La mamma ci ha preparato la cena. Ce l\'ha già portata.')">🔊</button></td><td><span class="ipa">/la ˈmam.ma tʃi a pre.paˈra.to la ˈtʃe.na tʃe la dʒa porˈta.ta/</span><br><span class="pronuncia-guia">(La MÁM-ma tchi á pre-pa-RÁ-to la TCHÊ-na. Tche la djá por-TÁ-ta)</span></td><td>A mamãe nos preparou o jantar. Ela já o trouxe para nós.</td></tr>
+    <tr><td>26. Hai bisogno di una mano? <button class="audio-link" onclick="playAudio('Hai bisogno di una mano?')">🔊</button></td><td><span class="ipa">/ˈai biˈzoɲ.ɲo di ˈu.na ˈma.no/</span><br><span class="pronuncia-guia">(Ái bi-ZÔ-nho di Ú-na MÁ-no?)</span></td><td>Você precisa de uma mão (ajuda)?</td></tr>
+    <tr><td>27. Grazie, sei molto gentile. <button class="audio-link" onclick="playAudio('Grazie, sei molto gentile.')">🔊</button></td><td><span class="ipa">/ˈɡrat.tsje ˈsɛi ˈmol.to dʒenˈti.le/</span><br><span class="pronuncia-guia">(GRÁ-tsie, séi MÓL-to djen-TÍ-le)</span></td><td>Obrigado, você é muito gentil.</td></tr>
+    <tr><td>28. Se hai bisogno, chiamami. <button class="audio-link" onclick="playAudio('Se hai bisogno, chiamami.')">🔊</button></td><td><span class="ipa">/se ˈai biˈzoɲ.ɲo ˈkja.ma.mi/</span><br><span class="pronuncia-guia">(Se ái bi-ZÔ-nho, QUIÁ-ma-mi)</span></td><td>Se você precisar, me chame.</td></tr>
+    <tr><td>29. Ti ringrazio per il tuo aiuto. <button class="audio-link" onclick="playAudio('Ti ringrazio per il tuo aiuto.')">🔊</button></td><td><span class="ipa">/ti rinˈɡrat.tsjo per il ˈtu.o aˈju.to/</span><br><span class="pronuncia-guia">(Ti rin-GRÁ-tsio per il TÚ-o a-IÚ-to)</span></td><td>Agradeço-te pela sua ajuda.</td></tr>
+    <tr><td>30. Prego, è stato un piacere. <button class="audio-link" onclick="playAudio('Prego, è stato un piacere.')">🔊</button></td><td><span class="ipa">/ˈprɛ.ɡo ɛ ˈsta.to um pjaˈtʃe.re/</span><br><span class="pronuncia-guia">(PRÉ-go, é STÁ-to um pia-TCHÊ-re)</span></td><td>De nada, foi um prazer.</td></tr>
+    <tr><td>31. Ho un regalo per te. Spero che ti piaccia. <button class="audio-link" onclick="playAudio('Ho un regalo per te. Spero che ti piaccia.')">🔊</button></td><td><span class="ipa">/ɔ un reˈɡa.lo per te ˈspɛ.ro ke ti ˈpjat.tʃa/</span><br><span class="pronuncia-guia">(Ó un re-GÁ-lo per té. SPÉ-ro ke ti PIÁ-tcha)</span></td><td>Tenho um presente para você. Espero que goste.</td></tr>
+    <tr><td>32. Che bel pensiero! <button class="audio-link" onclick="playAudio('Che bel pensiero!')">🔊</button></td><td><span class="ipa">/ke bɛl penˈsjɛ.ro/</span><br><span class="pronuncia-guia">(Ke bél pen-SIÉ-ro!)</span></td><td>Que bela lembrança!</td></tr>
+    <tr><td>33. Posso scartarlo subito? <button class="audio-link" onclick="playAudio('Posso scartarlo subito?')">🔊</button></td><td><span class="ipa">/ˈpɔs.so skarˈtar.lo ˈsu.bi.to/</span><br><span class="pronuncia-guia">(PÓS-so scar-TÁR-lo SÚ-bi-to?)</span></td><td>Posso desembrulhá-lo agora?</td></tr>
+    <tr><td>34. Certo, aprilo! <button class="audio-link" onclick="playAudio('Certo, aprilo!')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to ˈa.pri.lo/</span><br><span class="pronuncia-guia">(TCHÉR-to, Á-pri-lo!)</span></td><td>Claro, abra-o!</td></tr>
+    <tr><td>35. Non dovevi disturbarvi. <button class="audio-link" onclick="playAudio('Non dovevi disturbarvi.')">🔊</button></td><td><span class="ipa">/non doˈve.vi di.sturˈbar.vi/</span><br><span class="pronuncia-guia">(Non do-VÊ-vi dis-tur-BÁR-vi)</span></td><td>Não precisava se incomodar. (para 'voi')</td></tr>
+    <tr><td>36. Nessun disturbo! Lo abbiamo fatto volentieri. <button class="audio-link" onclick="playAudio('Nessun disturbo! Lo abbiamo fatto volentieri.')">🔊</button></td><td><span class="ipa">/nesˈsun diˈstur.bo lo abˈbja.mo ˈfat.to vo.lenˈtjɛ.ri/</span><br><span class="pronuncia-guia">(Nes-SÚN dis-TÚR-bo! Lo ab-BIÁ-mo FÁT-to vo-len-TIÉ-ri)</span></td><td>Nenhum incômodo! Fizemo-lo com prazer.</td></tr>
+    <tr><td>37. Mi serve un favore. Me lo puoi fare? <button class="audio-link" onclick="playAudio('Mi serve un favore. Me lo puoi fare?')">🔊</button></td><td><span class="ipa">/mi ˈsɛr.ve un faˈvo.re me lo ˈpwɔi ˈfa.re/</span><br><span class="pronuncia-guia">(Mi SÉR-ve un fa-VÔ-re. Me lo puói FÁ-re?)</span></td><td>Preciso de um favor. Pode fazê-lo para mim?</td></tr>
+    <tr><td>38. Certo, se posso, te lo faccio. <button class="audio-link" onclick="playAudio('Certo, se posso, te lo faccio.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to se ˈpɔs.so te lo ˈfat.tʃo/</span><br><span class="pronuncia-guia">(TCHÉR-to, se PÓS-so, te lo FÁ-tcho)</span></td><td>Claro, se eu puder, o faço para você.</td></tr>
+    <tr><td>39. Ho dimenticato le chiavi. Me le porti? <button class="audio-link" onclick="playAudio('Ho dimenticato le chiavi. Me le porti?')">🔊</button></td><td><span class="ipa">/ɔ di.men.tiˈka.to le ˈkja.vi me le ˈpɔr.ti/</span><br><span class="pronuncia-guia">(Ó di-men-ti-CÁ-to le QUIÁ-vi. Me le PÓR-ti?)</span></td><td>Esqueci as chaves. Você as traz para mim?</td></tr>
+    <tr><td>40. Arrivo subito e te le porto. <button class="audio-link" onclick="playAudio('Arrivo subito e te le porto.')">🔊</button></td><td><span class="ipa">/arˈri.vo ˈsu.bi.to e te le ˈpɔr.to/</span><br><span class="pronuncia-guia">(Ar-RÍ-vo SÚ-bi-to e te le PÓR-to)</span></td><td>Chego logo e as levo para você.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Rito del Regalo</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+In Italia, fare un regalo è un gesto pieno di significati. Quando sei invitato a cena a casa di qualcuno per la prima volta, è buona educazione non presentarsi a mani vuote. Di solito, si porta una bottiglia di buon vino o un vassoio di pasticcini dalla pasticceria. È un modo per ringraziare chi ti ospita. Per i compleanni, si cerca sempre di fare un "pensiero", anche piccolo, per mostrare affetto. Un aspetto importante è la presentazione: gli italiani amano incartare i regali con bella carta e un fiocco. Scartare il regalo davanti a chi te lo ha dato è considerato un gesto di apprezzamento. E se qualcuno ti fa un favore, non basta dire "grazie". Spesso, si cerca di "ricambiare il favore" in un'altra occasione. È un ciclo di gentilezza che rafforza le relazioni sociali.
+</p>
+<p><strong>Pergunta:</strong> O que é considerado boa educação quando se é convidado para jantar na casa de um italiano pela primeira vez?</p>
+<ol type="A">
+  <li>Chiedere cosa si mangerà per decidere se accettare l'invito.</li>
+  <li>Portare un regalo, come una bottiglia di vino o dei dolci.</li>
+  <li>Arrivare con almeno trenta minuti di ritardo.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Substitua a parte em negrito pelo pronome combinado: "Puoi prestare la penna a me?" -> _________ puoi prestare?</li>
+    <li>Substitua a parte em negrito pelo pronome combinado: "Ho comprato i fiori per te." -> "_________ ho comprati."</li>
+    <li>Complete a frase: "Se vedi Marco, _________ (a lui + il libro) puoi dare?"</li>
+    <li>Traduza para o italiano: "Ele nos conta a história."</li>
+    <li>Substitua a parte em negrito pelo pronome combinado: "Avete detto la verità a noi?" -> "_________ avete detta?"</li>
+    <li>Complete a frase: "Chi ha dato le chiavi a Maria? _________ (a lei + le chiavi) ho date io."</li>
+    <li>Traduza para o italiano: "Eu o explico a você (formal)."</li>
+    <li>Substitua a parte em negrito pelo pronome combinado: "Spedisco il pacco a voi." -> "_________ spedisco domani."</li>
+    <li>Traduza para o italiano: "Eles me disseram isso."</li>
+    <li>Complete a frase: "Ho preparato una sorpresa per i miei genitori. _________ (a loro + la sorpresa) farò stasera."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som de `GLI` vs. `GLIE`</h4>
+  <p>Na aula 9, aprendemos o som de `gli`, que é como o nosso "lh". Agora, com os pronomes combinados, encontramos a forma `glie`. A pronúncia é muito parecida, mas com uma leve diferença.</p>
+  <ul>
+    <li><strong>GLI</strong> (som de "lhi"): A língua se espalha no céu da boca. É um som único e palatal. Ex: fi<strong>gli</strong>o, fami<strong>gli</strong>a.</li>
+    <li><strong>GLIE</strong> (som de "lhiê"): É o mesmo som de `gli`, mas seguido pelo som claro da vogal "e". Ex: mo<strong>glie</strong> (mô-lhiê - esposa).</li>
+  </ul>
+   <p>Quando dizemos `glielo`, `gliela`, `glieli`, `gliele`, o som inicial é sempre este "lhiê". Tente dizer devagar: "lhiê-lo", "lhiê-la". Pratique para que a fusão soe natural e não como "gli-e-lo".</p>
+</div>
+
+<!-- Expressões Culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>La Bomboniera</h4>
+  <p>Em ocasiões importantes como casamentos, batizados, formaturas ou primeira comunhão, os italianos têm uma tradição muito especial: a <strong>"bomboniera"</strong>. Não é apenas uma lembrancinha. É um pequeno objeto de valor simbólico (muitas vezes de prata, cristal ou cerâmica) acompanhado por um saquinho com cinco "confetti" (amêndoas cobertas de açúcar). As cinco amêndoas simbolizam saúde, riqueza, felicidade, fertilidade e vida longa. Dar a "bomboniera" aos convidados é um gesto formal de agradecimento pela presença e pelos presentes recebidos. É uma tradição que mostra a importância de compartilhar a alegria dos momentos importantes da vida com a comunidade.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>Os <strong>pronomes combinados</strong> unem um pronome indireto e um direto para tornar a frase mais fluida.</li>
+  <li>A ordem é sempre: <strong>Indireto + Direto</strong> (ex: <em>te lo do</em> - "dou isso a você").</li>
+  <li>As formas <em>mi, ti, ci, vi</em> mudam para <strong>me, te, ce, ve</strong>.</li>
+  <li>As formas <em>gli, le, Le</em> se fundem em <strong>glie-</strong> (ex: <em>glielo, gliela...</em>).</li>
+  <li>No Passato Prossimo, o particípio passado <strong>concorda com o pronome direto</strong> (ex: <em>te l'ho dett<strong>a</strong></em>).</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Seu amigo te pede um livro emprestado. Escreva um mini-diálogo de 4 linhas. Use um pronome combinado na sua resposta no presente e depois, em outra frase, conte a um terceiro amigo o que você fez, usando o pronome combinado no Passato Prossimo. Exemplo: <em>Amico: "Mi presti quel libro?" Tu: "Certo, te lo presto subito." Poi, a un altro amico: "Marco voleva il libro e gliel'ho prestato."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (Portare un regalo, come una bottiglia di vino o dei dolci.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>ti</li>
+    <li>L'ho telefonato. -> <strong>Erro comum! Correto: Le ho telefonato.</strong> (`telefonare a` usa pronome indireto)</li>
+    <li>ci</li>
+    <li>Gli do il libro.</li>
+    <li>vi</li>
+    <li>Gli voglio parlare.</li>
+    <li>Le piace questo piatto?</li>
+    <li>gli</li>
+    <li>Mi presti la tua penna?</li>
+    <li>Gli</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
